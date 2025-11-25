@@ -135,11 +135,15 @@ sort: by_weight
 # 增加 ypyt 「亳州」bó，安徽省下辖的地级市。
 # 增加 aiap 「东营」，山东省下辖的地级市。
 # 增加 ipyt 「滨州」，山东省下辖的地级市。
+# 增加 agmm 「莱山」，山东省烟台市下辖的一个区。
+# 增加 agbj 「莱阳」，山东省烟台市下辖的县级市。
+# 增加 itbj 「海阳」，山东省烟台市下辖的县级市。
 # 增加 rajf 「拱墅」，浙江省杭州市下辖的一个区。
 # 增加 gack 「邢台」，河北省下辖的地级市。
 # 增加 tham 「自贡」，四川省下辖的地级市。
 # 增加 gawn 「武侯」，四川省成都市下辖的一个区。
 # 增加 pgsg 「定西」，甘肃省下辖的地级市。
+# 增加 gdii 「天水」，甘肃省下辖的地级市。
 # 增加 kwkr 「哈啤」，哈尔滨啤酒的简称。
 # 增加 kket 「品胜」，一家知名的手机配件公司。
 #（1）调频 pubb 「袜子」>「裙子」
@@ -521,6 +525,7 @@ sort: by_weight
 # 增加 gdqt 「斑鬣狗」
 # 增加 itqn 「小笼包」
 # 增加 tcyn 「长颈鹿」
+# 增加 ylaq 「市辖区」
 # 增加 gtut 「不知道」
 # 增加 kgtk 「哪一种」
 # 增加 igai 「滔天巨浪」
@@ -544,6 +549,7 @@ sort: by_weight
 # >>> 调频 txdg 「敏感」>「第三」
 # >>> 调频 lkgk 「回事」>「加速」
 # >>> 调频 fgfg 「二十」>「十二」
+# >>> 调频 wwiy 「偷渡」>「人流」
 # >>> 调频 trnt 「特性」>「我」
 # >>> 调频 trnt 「轻巧」>「轻」
 # >>> 调频 udng 「翔」>「关怀」
@@ -556,6 +562,7 @@ sort: by_weight
 # >>> 调频 afwt 「菱」>「著作」
 # >>> 调频 rtfj 「卑」>「挺进」「插进」
 # >>> 调频 qnad 「馍」>「馆藏」「包藏」
+# >>> 调频 khuj 「蹭」>「中间」「中意」
 # >>> 调频 nygc 「迟到」>「以致」「以至」
 # >>> 调频 qnud 「馒头」>「饲养」「包头」
 # >>> 调频 khud 「噱头」>「遣送」
@@ -580,7 +587,6 @@ sort: by_weight
 # >>> 调频 mmqu 「岚」>「岗」mmq 已经出字。
 # >>> 调频 sgjg 「桓」>「醒」sgj 已经出字。删除「酌量」，太不常用了。
 # >>> 调频 ukqb 「竞」>「兑」，删除「兗」，太不常用了。
-# >>> 调频 rufh 「抖」>「拌」
 # >>> 调频 ywwf 「座」>「卒」
 # 增加 inkh 「烫嘴」「漏嘴」
 # 增加 ywww 「认怂」「讹人」
@@ -590,6 +596,7 @@ sort: by_weight
 # 增加 gifc 「不去」「不动」
 # 增加 fhxg 「越线」「走线」
 # 增加 swsc 「榆树」「桧树」
+# 增加 dggm 「古丽」「古现」。删除【三两】，太不常用了。
 # 增加 ytqn 「旋钮」
 # 增加 yukg 「谥号」
 # 增加 yyjy 「文景」
@@ -634,7 +641,6 @@ sort: by_weight
 #（1）调频 dgbb 「厂子」>「石子」
 #（2）增加 dgbb 「厨子」「犬子」
 #（3）最终 dgbb 「厂子」>「厨子」>「石子」>「犬子」
-# 增加 dggm 「古丽」，新疆遍地「古丽」。
 # 增加 fafd 「塔城」，新疆的地级地区，由伊犁代管。
 # 增加 badw 「阿勒泰」，新疆的地级地区，由伊犁代管。
 # 增加 fqfj 「坎儿井」，新疆吐鲁番的地下水利工程。
@@ -758,6 +764,7 @@ sort: by_weight
 # 增加 tfgh 「等下」「靠下」
 # 增加 rcud 「挨着」「反叛」
 # 增加 rukh 「拦路」「拉胯」
+# 增加 gdtf 「天选」「天街」
 # 增加 iapl 「洪荒之力」
 # 增加 aaww 「草菅人命」
 # 增加 gifr 「王婆卖瓜」
@@ -773,6 +780,7 @@ sort: by_weight
 # 增加 xlwf 「疑罪从无」
 # 增加 ggff 「来来去去」
 # 增加 mfut 「风雨兼程」
+# 增加 oqoo 「火急火燎」
 # 增加 apiq 「荣光」
 # 增加 adgh 「欺下」
 # 增加 ffyn 「填房」
@@ -995,7 +1003,6 @@ sort: by_weight
 # 增加 yyir 「广汽」，广汽集团的简称。
 # 增加 ggir 「一汽」，一汽集团的简称。
 # 增加 voiq 「灵耀」，华硕的灵耀。
-# 增加 gdtf 「天选」，华硕的天选。
 #（1）调频 fhwy 「赶集」>「真伪」
 #（2）增加 fhwy 「起售」
 #（3）最终 fhwy 「赶集」>「起售」>「真伪」
@@ -1133,7 +1140,25 @@ sort: by_weight
 # 增加 ftrg 「教皇」
 # 增加 tmny 「向心」
 # 增加 dfdq 「夸克」
+# 增加 uxhh 「递上」
+# 增加 yqum 「底商」
 # >>> 删除 tudi 「冬耕」，太不常用了。
+# 增加 xval 「绿萝」
+# 增加 bbvn 「子鼠」
+# 增加 lksh 「圆椒」
+# 增加 gmld 「瑞恩」Ryan
+# 增加 uduj 「凑单」
+# 增加 udaw 「养花」
+# 增加 rskt 「打呼」
+# 增加 pvhj 「安卓」
+# 增加 mhkg 「帐号」
+# 增加 tdpu 「短袖」
+# 增加 pulp 「裙边」
+# 增加 game 「开髓」
+# 增加 qgsg 「鲜醇」
+# 增加 tjsg 「香醋」
+# 增加 agud 「芋头」
+# 增加 agbj 「莱阳」
 #
 # ------------------------------------------
 # 增加的长字成语，大于4字
@@ -1149,6 +1174,7 @@ sort: by_weight
 # 删除 pyfi 「祙」，太不常用了。
 # 删除 pyfj 「禇」，太不常用了。
 # 删除 boye 「褧」，太不常用了。
+# 删除 hama 「虥」，太不常用了。
 # 删除 xdcy 「紘」「紱」，只保留「纮」。
 # 增加 qadw 「𫓹」，「錤」的简体字，𫓹 扩展C U+2B4F9
 # 增加 iqdm 「𫖯」，「頫」的简体字，𫖯 扩展C U+2B5AF
@@ -1313,6 +1339,10 @@ sort: by_weight
 # >>> 极点五笔里，只有 dmjf 是「耐」
 # 增加减码提前出字  dm  「耐」，二简二重「面」「耐」
 # 增加减码提前出字  dmj 「耐」，三简二重「而」「耐」
+# >>> 极点五笔里，只有 ymhj 是「市」
+# 增加减码提前出字  y   「市」，一简三重「主」「言」「市」
+# 增加减码提前出字  ym  「市」，二简二重「高」「市」
+# 增加减码提前出字  ymh 「市」，三简三重「讪」「市」「訕」
 # >>> 另外，删除 fcu 支、dnv 尢，减少造成干扰。
 # 
 # ------------------------------------------
@@ -2460,6 +2490,7 @@ sort: by_weight
 荆芥	agaw	10734
 荆花	agaw	10000
 邼	agbh	888
+莱阳	agbj	10467
 萅	agbj	888
 芚	agbn	888
 巧劲	agca	10000
@@ -2540,6 +2571,7 @@ sort: by_weight
 蕀	agmi	888
 莿	agmj	888
 蓸	agmj	888
+莱山	agmm	10423
 颟	agmm	10000
 蓛	agmt	888
 蔶	agmu	888
@@ -2596,6 +2628,7 @@ sort: by_weight
 苹	agu	10000
 药到病除	agub	10000
 葬送	agud	10000
+芋头	agud	9837
 苹	aguh	10000
 荚	aguw	10000
 荆门	aguy	10000
@@ -5785,6 +5818,7 @@ sort: by_weight
 阿联酋	bbus	10000
 孤孤单单	bbuu	10000
 子弟	bbux	10000
+子鼠	bbvn	11999
 子婿	bbvn	10000
 子群	bbvt	10000
 子女	bbvv	10000
@@ -10699,7 +10733,7 @@ sort: by_weight
 硬逼	dggk	9900
 古画	dggl	10000
 古丽	dggm	10472
-三两	dggm	10000
+古现	dggm	10372
 威武不屈	dggn	10000
 威严	dggo	10000
 三亚	dggo	9900
@@ -16904,6 +16938,7 @@ sort: by_weight
 老来俏	fgwi	10000
 十亿	fgwn	10000
 老天爷	fgwq	10000
+干爹	fgwq	9955
 朝不保夕	fgwq	9900
 二不休	fgws	10000
 十八	fgwt	10000
@@ -20392,6 +20427,7 @@ sort: by_weight
 瑛	gam	10000
 瑛	gamd	10000
 形骸	game	10000
+开髓	game	9645
 形同	gamg	10000
 貮	gami	888
 开山	gamm	10000
@@ -20818,6 +20854,7 @@ sort: by_weight
 天涯	gdid	10000
 一碗水端平	gdig	10000
 天波	gdih	10000
+天水	gdii	11956
 一石激起千层浪	gdii	10000
 正大光明	gdij	10000
 吞没	gdim	10000
@@ -20914,8 +20951,9 @@ sort: by_weight
 天梯	gdsu	10000
 天长	gdta	10000
 天敌	gdtd	10000
+天选	gdtf	10223
+天街	gdtf	10123
 天竺	gdtf	10000
-天选	gdtf	9934
 天生	gdtg	10000
 天籁	gdtg	9900
 瓑	gdth	888
@@ -23107,6 +23145,7 @@ sort: by_weight
 刺史	gmkq	10000
 两只	gmkw	10000
 遭罪	gmld	10000
+瑞恩	gmld	9435
 两国	gmlg	10000
 勣	gmln	888
 两边	gmlp	10000
@@ -25145,7 +25184,7 @@ sort: by_weight
 鸕	halo	888
 虏	halv	10000
 虎	ham	10000
-虥	hama	888
+# 虥	hama	888
 彪	hame	10000
 甝	hamf	888
 虤	hamm	888
@@ -30721,6 +30760,7 @@ sort: by_weight
 海子	itbb	10000
 海陆	itbf	10000
 洛阳	itbj	10000
+海阳	itbj	9726
 活出	itbm	11573
 泛出	itbm	10000
 沲	itbn	10000
@@ -36199,9 +36239,9 @@ sort: by_weight
 踫	khug	888
 蹄	khuh	10000
 躝	khui	888
-中间	khuj	10000
-中意	khuj	9900
-蹭	khuj	9800
+蹭	khuj	10000
+中间	khuj	9900
+中意	khuj	9800
 中部	khuk	10000
 路况	khuk	9995
 踣	khuk	9900
@@ -39392,6 +39432,7 @@ Sylphy	lfqk	9444
 圆顶	lksd	10000
 回本	lksg	10000
 回想	lksh	10000
+圆椒	lksh	9978
 回档	lksi	10000
 哿	lksk	10000
 驾机	lksm	10000
@@ -41494,6 +41535,7 @@ Sylphy	lfqk	9444
 贴吧	mhkc	10000
 幝	mhkf	888
 贴	mhkg	10000
+帐号	mhkg	9966
 岾	mhkg	888
 貼	mhkg	888
 幅员	mhkm	10000
@@ -47456,6 +47498,7 @@ Sylphy	lfqk	9444
 燃烧	oqoa	10000
 烯烃	oqoc	10000
 炊烟	oqol	10000
+火急火燎	oqoo	11973
 焰火	oqoo	10000
 炮火	oqoo	9900
 粼粼	oqoq	10000
@@ -49995,6 +50038,7 @@ Sylphy	lfqk	9444
 襗	pulf	888
 被罩	pulh	10000
 襡	pulj	888
+裙边	pulp	10458
 裢	pulp	10000
 褳	pulp	888
 裍	puls	888
@@ -50310,6 +50354,7 @@ Sylphy	lfqk	9444
 安于	pvgf	10000
 安平	pvgu	10000
 安上	pvhh	10000
+安卓	pvhj	11857
 案桌	pvhj	10000
 安眠	pvhn	10000
 安睡	pvht	10000
@@ -52314,6 +52359,7 @@ Sylphy	lfqk	9444
 解囊相助	qgse	10000
 乐不可支	qgsf	10000
 印本	qgsg	10000
+鲜醇	qgsg	9982
 锐不可当	qgsi	10000
 鳔	qgsi	9900
 鲄	qgsk	888
@@ -59945,6 +59991,7 @@ Sylphy	lfqk	9444
 打鸣	rskq	10000
 打听	rskr	10000
 打响	rskt	10000
+打呼	rskt	9873
 打转	rslf	10000
 打车	rslg	10000
 打架	rslk	10000
@@ -60429,8 +60476,8 @@ Sylphy	lfqk	9444
 抛头露面	rufd	10000
 撞墙	ruff	10000
 拦	rufg	10000
-抖	rufh	10000
-拌	rufh	9900
+拌	rufh	10000
+抖	rufh	9900
 气冲霄汉	rufi	10000
 接进	rufj	10000
 撞击	rufm	10000
@@ -65821,6 +65868,7 @@ Sylphy	lfqk	9444
 敌军	tdpl	10000
 甜蜜	tdpn	10000
 知之	tdpp	10000
+短袖	tdpu	11732
 短裤	tdpu	10000
 短裙	tdpu	9900
 短袜	tdpu	9800
@@ -67894,6 +67942,7 @@ Sylphy	lfqk	9444
 得票	tjsf	10000
 复本	tjsg	10000
 香醇	tjsg	9900
+香醋	tjsg	9763
 复查	tjsj	10000
 复机	tjsm	10000
 香槟	tjsp	10000
@@ -71073,6 +71122,7 @@ Sylphy	lfqk	9444
 头功	udal	10000
 减薪	udau	10000
 关切	udav	10000
+养花	udaw	11447
 送花	udaw	10000
 送药	udax	10000
 北大荒	uday	10000
@@ -71429,6 +71479,7 @@ Sylphy	lfqk	9444
 羊羔	udug	9900
 療	udui	888
 善意	uduj	10000
+凑单	uduj	9824
 善	uduk	10000
 状况	uduk	9900
 头部	uduk	9800
@@ -74802,6 +74853,7 @@ Sylphy	lfqk	9444
 凝眸	uxhc	10000
 鹈	uxhg	10000
 北上	uxhh	10000
+递上	uxhh	9745
 剃	uxhj	10000
 弚	uxhj	888
 鵜	uxho	888
@@ -81341,8 +81393,8 @@ Sylphy	lfqk	9444
 人海	wwit	10000
 假公济私	wwit	9900
 坐浴	wwiw	10000
-人流	wwiy	10000
-偷渡	wwiy	9900
+偷渡	wwiy	10000
+人流	wwiy	9900
 伱	wwiy	888
 价	wwj	10000
 从紧	wwjc	10000
@@ -84519,6 +84571,7 @@ Sylphy	lfqk	9444
 绿荫	xvab	10000
 绿藻	xvai	10000
 绿草	xvaj	10000
+绿萝	xval	10234
 绿茵	xval	10000
 绿营	xvap	10000
 绿茶	xvaw	10000
@@ -85119,6 +85172,7 @@ Sylphy	lfqk	9444
 毋庸讳言	xyyy	10000
 主	y	10000
 言	y	9900
+市	y	9873
 度	ya	10000
 试	yaa	10000
 试工	yaaa	10000
@@ -86839,6 +86893,7 @@ Sylphy	lfqk	9444
 为戒	ylaa	10000
 为期	ylad	10000
 为荣	ylap	10000
+市辖区	ylaq	11299
 库区	ylaq	10000
 廙	ylaw	888
 为了	ylbn	10000
@@ -86968,6 +87023,7 @@ Sylphy	lfqk	9444
 库房	ylyn	10000
 为文	ylyy	10000
 高	ym	10000
+市	ym	9977
 高工	ymaa	10000
 调节	ymab	10000
 高斯	ymad	9848
@@ -87060,6 +87116,7 @@ Sylphy	lfqk	9444
 高平	ymgu	10000
 譝	ymgv	888
 讪	ymh	10000
+市	ymh	9987
 訕	ymh	888
 调皮	ymhc	10000
 调频	ymhi	10000
@@ -88186,6 +88243,7 @@ Sylphy	lfqk	9444
 询问	yquk	10000
 底部	yquk	9900
 底端	yqum	10000
+底商	yqum	9936
 义弟	yqux	10000
 诡辩	yquy	10000
 谄	yqv	10000
